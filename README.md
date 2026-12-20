@@ -17,6 +17,7 @@
 Запустите build.bat — установятся зависимости и соберётся dist\tg_bot.exe.
 
 Запустите dist\tg_bot.exe, заполните окно настройки (создастся config.env); для автозапуска добавьте ярлык или .vbs в shell:startup.
+
 EN
 The builder packages a Telegram bot for Windows 10 into a single .exe file, without any hardcoded tokens or IDs. It sends a notification when the PC starts, captures screenshots (without triggering system toast notifications), and operates via a local proxy, making it safe to move between different environments.
 How it works
